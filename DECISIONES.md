@@ -6,6 +6,14 @@
 
 ---
 
+## 28 noviembre 2026
+
+| Decisión | Motivo | Quién |
+|----------|--------|-------|
+| La pieza de cierre del viernes 27 («No nos presentamos. Seguimos midiendo») no se publica: el 27 la persona no estuvo, el 28 es jornada de reflexión y el 29 se vota. Tal como está no sirve después: termina con «Mañana no publicaremos nada». Su idea se usa en la primera pieza después del 29N, la que cuente cómo sigue el proyecto | La regla del calendario: el 28, nada. Publicarla tarde con ese texto sería engañoso | IA |
+
+---
+
 ## 26 noviembre 2026
 
 | Decisión | Motivo | Quién |
