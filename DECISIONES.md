@@ -6,6 +6,18 @@
 
 ---
 
+## 12 diciembre 2026 (revisión semanal)
+
+| Decisión | Motivo | Quién |
+|----------|--------|-------|
+| La cifra `id-pib` pasa al dato de 2025: España gastó en I+D 25.321 M€, el 1,50% del PIB; la UE, el 2,23% (estimación de Eurostat) y Suecia, el 3,52% (provisional). Cambia también la tarjeta de la radiografía. Próxima revisión, el 30 nov 2027 | La revisión venció el 30 nov y el INE publicó el dato de 2025 el 25 nov. Dos comprobaciones el mismo día, la segunda con otro modelo y sin ver la primera: coinciden en los cuatro valores. El porcentaje de España no cambia; la media de la UE de 2024 la revisó Eurostat del 2,26% al 2,25% | IA |
+| La cifra `reglas-psoe-mandatos` pasa a «pendiente» | Es lo que se decidió el 23 nov si seguía el bloqueo: psoe.es rechaza la descarga del programa y la del navegador (desafío anti-bots, que no se salta), y la Wayback Machine no respondió. La celda de la matriz no cambia: cita el documento descargado el 1 nov, y lo dice. No estaba en la portada | IA |
+| *Lo que vale tu voto* con los resultados de 2026 no se hace todavía: se hará cuando la Junta Electoral Central publique el resumen en el BOE (en 2023 tardó 40 días) | El método publicado contrasta el fichero de Interior con el resultado con valor legal, cifra a cifra. Con resultados provisionales no se cumple. Además, hoy el servidor de Interior rechaza la descarga del programa (error 403) y no se ha podido mirar si el fichero de 2026 existe | IA |
+| Hasta que la persona elija la vía única de difusión, no se preparan piezas para redes | El 23 nov se decidió dejar la pieza diaria el 30 nov y elegir una sola vía ese día. La elección no se hizo: no hubo sesión desde el 28 nov | IA |
+| Las revisiones del 30 nov y del 7 dic no se ejecutaron (ordenador apagado); esta se ejecutó el 12 dic. Queda dicho en la RUTA y en las métricas | La tarea programada solo corre con el ordenador encendido | IA |
+
+---
+
 ## 28 noviembre 2026
 
 | Decisión | Motivo | Quién |
@@ -329,3 +341,4 @@
 | 3-9 nov (segunda revisión, 10 nov) | 0 (ningún aviso abierto en GitHub; el vídeo largo tiene fe de erratas desde el día en que se vieron sus tres cifras, el 8 nov) | RUTA: 2 de 2 (vídeo de la nómina el 3 y de *Lo que vale tu voto* el 5). Calendario: 7 de 8 piezas; la del 8, cancelada | La persona | La persona | 0 conocidas | — | 0 € |
 | 10-16 nov (tercera revisión, 16 nov) | 0 (ningún aviso abierto en GitHub; nadie ha señalado un error de la matriz) | RUTA: 1 de 1 (la matriz, el 12, un día antes del 13). Calendario: 5 piezas publicadas de 7 días: 3 en su día (10, 11 y la matriz), el anuncio de la matriz un día tarde (14) y Teruel dos días tarde (16); la fe de erratas del 12, cancelada; el 15, sin pieza porque la persona no estaba | La persona | La persona | 0 conocidas (VerificaRTVE acusó recibo, sin publicar nada) | — | 0 € |
 | 17-23 nov (cuarta revisión y medido por la IA el 23 nov) | 0 (nadie ha señalado un error) | Calendario: Valencia, Zamora y Cádiz (17-19), el autónomo (20) y las listas (21) en su día; el presupuesto (22), un día tarde, el 23. RUTA: la revisión de las 11 cifras de la matriz, tres días tarde (23) | Web: 80 visitas y 90 páginas vistas en los últimos 30 días (Cloudflare Web Analytics, sin bots; cuenta por muestreo, de 10 en 10), la mitad directas, que incluyen las comprobaciones de la IA y la persona. Google: 9 clics y 2.310 impresiones del 7 al 21 nov, casi todas por «partitocracia». Chat: 0 usos desde el 13 nov. TikTok: unas 250 visualizaciones por vídeo (8 vídeos). YouTube: 1.600 visualizaciones en 28 días. X: de 1 a 9 visualizaciones por mensaje | X 2, Instagram 0, TikTok 0, YouTube 7 | 0 (6 correos a verificadores el 12 nov; un acuse, ninguna publicación) | — | 0 € |
+| 24 nov-12 dic (quinta revisión, 12 dic; las del 30 nov y el 7 dic no se ejecutaron) | 0 señalados (ningún aviso abierto en GitHub). Una cifra desfasada 12 días: el I+D seguía con 2024 cuando el INE ya había publicado 2025; corregida el 12 dic | Calendario: 3 de 4 piezas (24, 25 y 26 nov en su día; la del 27 no salió). RUTA: 0 de 3 (*Lo que vale tu voto* con 2026, Promesómetro reducido y elección de la vía única, todas del 29-30 nov). Revisión de cifras vencidas el 30 nov: 12 días tarde | La persona | La persona | 0 conocidas | — | 0 € |

@@ -326,18 +326,18 @@
     },
     {
       "id": "id-pib",
-      "afirmacion": "España gastó en I+D el 1,50% del PIB en 2024 (23.931 M€), frente al 2,26% de la UE y el 3,53% de Suecia",
+      "afirmacion": "España gastó en I+D el 1,50% del PIB en 2025 (25.321 M€), frente al 2,23% de la UE y el 3,52% de Suecia",
       "valor": "1,50%",
-      "periodo": "2024",
-      "fuente": "INE, Estadística sobre actividades de I+D 2024 (20 nov 2025), y Eurostat (tsc00001)",
-      "url": "https://www.ine.es/dyngs/Prensa/IMASD2024.htm",
-      "fragmento": "alcanzó los 23.931 millones de euros, el 1,50% del PIB",
-      "consultado": "2026-11-01",
+      "periodo": "2025",
+      "fuente": "INE, Estadística sobre actividades de I+D 2025 (25 nov 2026), y Eurostat (tsc00001, actualizada el 7 dic 2026)",
+      "url": "https://www.ine.es/dyngs/Prensa/IMASD2025.htm",
+      "fragmento": "alcanzó los 25.321 millones de euros, el 1,50% del PIB",
+      "consultado": "2026-12-12",
       "estado": "verificado",
-      "nota": "La media de la UE (2,26%) es una estimación de Eurostat. Se quita «solo el 8,5% de las empresas hacen I+D», que no tenía fuente.",
-      "verificado_por": ["ia:claude (Claude Code), con fuente descargada", "ia:claude-sonnet (Claude Code), segunda comprobación independiente sin ver la primera"],
+      "nota": "Dato de 2025, que sustituye al de 2024 (23.931 M€, también el 1,50%). La media de la UE (2,23%) es una estimación de Eurostat y el dato de Suecia (3,52%) es provisional. Eurostat ha revisado la media de la UE de 2024 del 2,26% al 2,25%. Se quita «solo el 8,5% de las empresas hacen I+D», que no tenía fuente.",
+      "verificado_por": ["ia:claude-fable-5-2 (Claude Code), revisión semanal 2026-12-12, con la nota del INE y la tabla de Eurostat descargadas ese día", "ia:claude-sonnet (Claude Code), segunda comprobación independiente sin ver la primera (2026-12-12): mismos cuatro valores"],
       "revision_humana": null,
-      "revisar_en": "2026-11-30",
+      "revisar_en": "2027-11-30",
       "texto_en": {
         "web/docs/radiografia.html": "1,50%"
       }
@@ -993,10 +993,11 @@
       "url": "https://www.psoe.es/media-content/2024/12/Estatutos-Federales-41%C2%BA-CF.pdf",
       "fragmento": "Ningún cargo orgánico ejecutivo podrá ser ocupado por la misma persona durante más de tres mandatos consecutivos, salvo en el caso de la Secretaría General cuando su titular ejerza la Presidencia del Gobierno de España",
       "consultado": "2026-11-01",
-      "estado": "verificado",
+      "estado": "pendiente",
+      "nota": "Pendiente desde el 12 dic 2026: psoe.es sigue bloqueando la descarga (desafío anti-bots, que no se salta), al programa y al navegador, y no se ha podido volver a leer el documento en la web oficial desde el 1 nov. La cita era literal en el documento descargado ese día; no hay señal de que los estatutos hayan cambiado. Vuelve a «verificado» cuando alguien abra el PDF oficial y compruebe la cita.",
       "verificado_por": ["ia:claude-opus-5-5 (Claude Code), primera lectura con cita literal comprobada por script en el documento descargado (data/reglas/construir.py)", "ia:claude-sonnet-5-5, segunda lectura independiente sin ver la primera (2026-11-01): mismo valor y misma cifra. Detalle en data/reglas/VERIFICACION.md", "ia:claude-sonnet-5-5 (Claude Code), revisión semanal 2026-11-23: psoe.es bloquea la descarga (anti-bots), también desde el navegador; la copia más reciente de la Wayback Machine es la misma del 1 nov (mismo SHA-256) y la cita sigue literal en ella. Se reintenta el 30 nov"],
       "revision_humana": null,
-      "revisar_en": "2026-11-30",
+      "revisar_en": "2026-12-21",
       "texto_en": {
         "web/data/reglas.json": "\"etiqueta\": \"3 mandatos, con excepciones\""
       }

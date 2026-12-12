@@ -1,8 +1,20 @@
 # Ruta
 
-*Actualizada: 23 noviembre 2026 · Es el único documento que dice **qué hacer y en qué orden**. Los demás son detalle.*
+*Actualizada: 12 diciembre 2026 · Es el único documento que dice **qué hacer y en qué orden**. Los demás son detalle.*
 
 ---
+
+## Revisión del 12 de diciembre (quinta semanal)
+
+- Las revisiones del 30 de noviembre y del 7 de diciembre no se ejecutaron: el ordenador no estaba encendido. Esta es la del 7 de diciembre, cinco días tarde. Desde el 28 de noviembre no se había hecho nada en el repositorio.
+- Hecho: las piezas del 24, el 25 y el 26 de noviembre salieron en su día. La del 27 no salió (decisión del 28 nov). Del 28 al 29, nada, como mandaba el calendario.
+- Cifras: el gasto en I+D pasa al dato de 2025 (25.321 M€, el 1,50% del PIB; UE 2,23%, Suecia 3,52%), con dos comprobaciones. La cifra de los estatutos del PSOE pasa a «pendiente»: psoe.es sigue bloqueando la descarga.
+- Va tarde, todo lo del 29-30 de noviembre: *Lo que vale tu voto* con los resultados de 2026, el Promesómetro reducido y la elección de la vía única de difusión.
+- Cambios del plan:
+  - *Lo que vale tu voto* con 2026 se hace cuando la Junta Electoral Central publique el resumen de resultados en el BOE, que es el dato con valor legal y el contraste que usa el método. En 2023 tardó 40 días: se espera para la primera quincena de enero. Cada revisión semanal lo mira. Hasta entonces la página sigue con 2023 y lo dice.
+  - El Promesómetro reducido y el marcador esperan a que la persona elija la vía única (pendiente desde el 30 nov) y a que haya Gobierno. Mientras, no se preparan piezas para redes: solo web y cifras al día.
+  - Lun 14 dic: revisar las 11 cifras que vencen el 15 (las nueve del voto de 2023, la abstención media y el paro juvenil). Lun 21 dic: las 10 de la matriz y reintentar la del PSOE. Lun 28 dic: las cuatro que vencen el 31, y aplicar el criterio de las 100 visitas reales por semana con los datos de Cloudflare.
+  - Primera revisión de enero (lun 4): pasar las calculadoras a los parámetros de 2027 (SMI de 18.004 €, cotizaciones y cuota de autónomos) cuando estén en el BOE.
 
 ## Revisión del 23 de noviembre (cuarta semanal)
 
@@ -100,12 +112,12 @@ Hasta enero hay un solo objetivo: **que la gente descubra el proyecto con herram
 ### Fase C · 21-29 nov — Cierre de campaña
 
 - 24-28 nov: ni encuestas propias ni ajenas · **28 nov: silencio total**
-- 29 nov: con los resultados, actualizar *Lo que vale tu voto* con 2026 (sustituye a «El otro Congreso»)
+- 29 nov: con los resultados, actualizar *Lo que vale tu voto* con 2026 (sustituye a «El otro Congreso»). **No hecho**: pasa a enero, cuando el resumen de la Junta Electoral Central salga en el BOE (revisión del 12 dic)
 
 ### Fase D · 30 nov-enero — Después
 
 - **30 nov: se deja la pieza diaria en todas las redes.** En tres semanas trajo unas 80 visitas a la web en 30 días y casi ningún seguidor. Se mantienen la web y las cifras al día y se elige una sola vía de difusión con los datos de la campaña (candidatas: llevar la matriz a periodistas, o YouTube). Criterio: si a final de diciembre la web no llega a 100 visitas reales por semana, se cierra la difusión y se publica un informe final del experimento
-- 30 nov: compromisos de quienes obtengan escaño (Promesómetro reducido)
+- 30 nov: compromisos de quienes obtengan escaño (Promesómetro reducido). **No hecho**: espera a la elección de la vía única y a que haya Gobierno (revisión del 12 dic)
 - **Candidata a vía única (propuesta de la persona, 23 nov): auditar al Gobierno que salga del 29N decisión a decisión.** Une el Promesómetro, el Decretómetro y la contrapropuesta en una sola ficha por decisión, con tres columnas: lo que hace (BOE y referencias del Consejo de Ministros), lo que prometió (programa, con cita literal y página, como en la matriz) y lo que habríamos hecho nosotros. Condiciones: las dos primeras columnas se verifican como cualquier cifra; la tercera va marcada como propuesta propia y solo donde haya una trabajada, porque nuestros documentos son borradores; no se audita todo, solo los reales decretos-ley, las leyes y lo que toque una promesa del programa. Hasta que haya Gobierno nuevo, solo el Promesómetro de quienes gobiernen. Forma (la persona, 23 nov): una página muy visual, de un vistazo, y el detalle para quien quiera verlo. Arriba, un marcador por partido: el Gobierno, con sus promesas cumplidas, en marcha, parciales, incumplidas y sin empezar; cada partido de la oposición, con sus votos en el Congreso frente a lo que dice su programa (datos abiertos de votaciones del Congreso). Debajo, las decisiones por fecha y tema; al pulsar una, la ficha de tres columnas con su fuente y cómo votó cada grupo. Cada estado (cumplida, parcial…) necesita criterios escritos antes de empezar, como la escala de la matriz. No se llamará «barómetro»: en España es la palabra de las encuestas del CIS, y esto no mide opinión sino hechos documentados. La persona dio por bueno el boceto como base el 23 nov; está en `internal/marcador/boceto.html`, con datos inventados. No duplicar lo que ya existe (visto el 28 nov): Argos29N (argos29n.com) verifica las cifras que dan los candidatos en entrevistas, vídeos y el debate a cuatro, con fuente y minuto; el verificador de Felina Studio hace lo mismo con las tres entrevistas de The Wild Project, con dos IA, y deja fuera las promesas a propósito. Lo nuestro es lo que no cubren: promesas frente a hechos una vez en el Gobierno. Se puede enlazar a ellos y proponerles colaborar. Transcripción automática del debate a cuatro del 26 nov, sin separar quién habla, en `internal/marcador/debate_a4_2026-11-26.txt`, y las 123 promesas que se hicieron en él, por candidato y con su minuto (68 con cifra, fecha o ley concreta), en `internal/marcador/promesas_debate_a4.md`: cada cita está comprobada letra a letra contra la transcripción; antes de usar una, hay que escucharla en el vídeo
 - Diciembre: Decretómetro, fichas de medida, piloto de contrapropuesta con un tema (vivienda)
 - **Enero: decidir** con datos qué es Democracia Real, y si el nombre se mantiene (se confunde con Democracia Real Ya)
@@ -263,4 +275,4 @@ Sin audiencia, la auditoría no sirve de nada. Esto es lo que da a conocer el pr
 
 **Si un documento contradice a este, manda este.** Los cambios de prioridad se hacen aquí primero.
 
-*Revisar cada lunes hasta el 30 de noviembre.*
+*Revisar cada lunes.*
