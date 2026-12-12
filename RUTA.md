@@ -8,7 +8,7 @@
 
 - Las revisiones del 30 de noviembre y del 7 de diciembre no se ejecutaron: el ordenador no estaba encendido. Esta es la del 7 de diciembre, cinco días tarde. Desde el 28 de noviembre no se había hecho nada en el repositorio.
 - Hecho: las piezas del 24, el 25 y el 26 de noviembre salieron en su día. La del 27 no salió (decisión del 28 nov). Del 28 al 29, nada, como mandaba el calendario.
-- Cifras: el gasto en I+D pasa al dato de 2025 (25.321 M€, el 1,50% del PIB; UE 2,23%, Suecia 3,52%), con dos comprobaciones. La cifra de los estatutos del PSOE pasa a «pendiente»: psoe.es sigue bloqueando la descarga.
+- Cifras: el gasto en I+D pasa al dato de 2025 (25.321 M€, el 1,50% del PIB; UE 2,23%, Suecia 3,52%), con dos comprobaciones. La cifra de los estatutos del PSOE pasó a «pendiente» por la mañana, porque psoe.es sigue bloqueando la descarga, y volvió a «verificado» por la noche: la copia de la Wayback Machine del 3 dic es el mismo fichero del 1 nov.
 - Va tarde, todo lo del 29-30 de noviembre: *Lo que vale tu voto* con los resultados de 2026, el Promesómetro reducido y la elección de la vía única de difusión.
 - Cambios del plan:
   - *Lo que vale tu voto* con 2026 se hace cuando la Junta Electoral Central publique el resumen de resultados en el BOE, que es el dato con valor legal y el contraste que usa el método. En 2023 tardó 40 días: se espera para la primera quincena de enero. Cada revisión semanal lo mira. Hasta entonces la página sigue con 2023 y lo dice.
