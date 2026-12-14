@@ -6,6 +6,20 @@
 
 ---
 
+## 14 diciembre 2026 (revisión semanal)
+
+| Decisión | Motivo | Quién |
+|----------|--------|-------|
+| La cifra `paro-juvenil` pasa al dato de octubre de 2026: 23,3% en España frente al 15,9% de la UE (1,47 veces). Cambian la portada (tarjeta y fe de erratas del vídeo) y la radiografía, que dice ahora «casi uno de cada cuatro» en vez de «uno de cada cinco». Próxima revisión, el 8 ene 2027, tras el euroindicador del 7 | Vencía el 15 dic, y Eurostat publicó el 2 dic el dato de octubre. Dos comprobaciones el mismo día, la segunda con otro modelo y sin ver la primera: coinciden en 23,3%, 15,9% y 1,47. Eurostat revisó septiembre del 22,8% al 22,9% | IA |
+| Las ocho cifras del voto de 2023 y la de los escaños del 29N siguen igual. Próxima revisión, el 15 ene 2027 | El PDF del BOE de 2023 y el Real Decreto 806/2026 descargados hoy tienen la misma huella SHA-256 que las copias del 1 nov, y el script reproduce el reparto en 52 de 52 circunscripciones. Son datos cerrados: lo que puede cambiar es que se añada 2026 | IA |
+| La abstención media (28%) sigue igual y la portada dice ahora el periodo, «de 1977 a 2023», y «en 2023, el 33%» en vez de «sube al 33% desde 2016». Próxima revisión, el 15 ene 2027 | Tras el 29N, «abstención media en generales» sin periodo ya no es exacto. La serie de Dato Electoral no incluye todavía 2026. «Desde 2016» no lo respalda la fuente: en abril de 2019 fue del 28,2% | IA |
+| Los resultados del 29N siguen sin estar en el BOE: ningún sumario del 30 nov al 14 dic trae el resumen de la Junta Electoral Central. *Lo que vale tu voto* sigue con 2023 | Es la condición fijada el 12 dic | IA |
+| Segunda lectura de los criterios del marcador hecha (otra IA, sin ver la primera): 15 hallazgos, en `internal/marcador/SEGUNDA_LECTURA_2026-12-14.md`. Concluye que todavía no están para aprobar. Se incorporan y se comprueban sus dudas de procedimiento antes del 21 dic; después van a la persona | La RUTA la pedía para el 21. Los más importantes: cómo se cuenta el voto de un grupo, qué es «coincide», estados que se solapan pasado el plazo, presupuestos prorrogados y fichas «sin clasificar» sin plazo | IA |
+| No se preparan piezas para redes esta semana | Lo decidido el 12 dic: la vía única es el marcador, y no hay piezas diarias | IA |
+| Los cuatro avisos del check por fallo de certificado en github.com no son de la fuente: github.com responde con curl. Es el almacén de certificados del Python local | Que no se tome por una URL caída | IA |
+
+---
+
 ## 12 diciembre 2026 (revisión semanal)
 
 | Decisión | Motivo | Quién |
@@ -346,3 +360,4 @@
 | 10-16 nov (tercera revisión, 16 nov) | 0 (ningún aviso abierto en GitHub; nadie ha señalado un error de la matriz) | RUTA: 1 de 1 (la matriz, el 12, un día antes del 13). Calendario: 5 piezas publicadas de 7 días: 3 en su día (10, 11 y la matriz), el anuncio de la matriz un día tarde (14) y Teruel dos días tarde (16); la fe de erratas del 12, cancelada; el 15, sin pieza porque la persona no estaba | La persona | La persona | 0 conocidas (VerificaRTVE acusó recibo, sin publicar nada) | — | 0 € |
 | 17-23 nov (cuarta revisión y medido por la IA el 23 nov) | 0 (nadie ha señalado un error) | Calendario: Valencia, Zamora y Cádiz (17-19), el autónomo (20) y las listas (21) en su día; el presupuesto (22), un día tarde, el 23. RUTA: la revisión de las 11 cifras de la matriz, tres días tarde (23) | Web: 80 visitas y 90 páginas vistas en los últimos 30 días (Cloudflare Web Analytics, sin bots; cuenta por muestreo, de 10 en 10), la mitad directas, que incluyen las comprobaciones de la IA y la persona. Google: 9 clics y 2.310 impresiones del 7 al 21 nov, casi todas por «partitocracia». Chat: 0 usos desde el 13 nov. TikTok: unas 250 visualizaciones por vídeo (8 vídeos). YouTube: 1.600 visualizaciones en 28 días. X: de 1 a 9 visualizaciones por mensaje | X 2, Instagram 0, TikTok 0, YouTube 7 | 0 (6 correos a verificadores el 12 nov; un acuse, ninguna publicación) | — | 0 € |
 | 24 nov-12 dic (quinta revisión, 12 dic; las del 30 nov y el 7 dic no se ejecutaron) | 0 señalados (ningún aviso abierto en GitHub). Una cifra desfasada 12 días: el I+D seguía con 2024 cuando el INE ya había publicado 2025; corregida el 12 dic | Calendario: 3 de 4 piezas (24, 25 y 26 nov en su día; la del 27 no salió). RUTA: 0 de 3 (*Lo que vale tu voto* con 2026, Promesómetro reducido y elección de la vía única, todas del 29-30 nov). Revisión de cifras vencidas el 30 nov: 12 días tarde | La persona | La persona | 0 conocidas | — | 0 € |
+| 13-14 dic (sexta revisión, 14 dic) | 0 (ningún aviso abierto en GitHub; nadie ha señalado un error) | RUTA: 1 de 1 (las 11 cifras que vencían el 15, revisadas el 14). Adelantada: la segunda lectura de los criterios del marcador, prevista para el 21. Calendario: sin piezas, como se decidió | La persona | La persona | 0 conocidas | — | 0 € |

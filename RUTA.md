@@ -1,8 +1,18 @@
 # Ruta
 
-*Actualizada: 12 diciembre 2026 · Es el único documento que dice **qué hacer y en qué orden**. Los demás son detalle.*
+*Actualizada: 14 diciembre 2026 · Es el único documento que dice **qué hacer y en qué orden**. Los demás son detalle.*
 
 ---
+
+## Revisión del 14 de diciembre (sexta semanal)
+
+- Hecho: las 11 cifras que vencían el 15, revisadas el 14. Cambia una: el paro juvenil pasa al dato de octubre (23,3%; UE 15,9%), con dos comprobaciones. Las nueve del voto de 2023 y los escaños del 29N no cambian (mismos documentos, misma huella). La abstención media sigue en el 28%, y la portada dice ahora que es de 1977 a 2023.
+- Hecho antes de fecha: la segunda lectura de los criterios del marcador (prevista para el 21). Encuentra 15 problemas y concluye que todavía no están para aprobar: `internal/marcador/SEGUNDA_LECTURA_2026-12-14.md`.
+- Los resultados del 29N siguen sin estar en el BOE.
+- No va nada tarde. No hay piezas para redes, como se decidió el 12 dic.
+- Cambios del plan (dos próximas semanas):
+  - Lun 21 dic: incorporar la segunda lectura a los criterios y comprobar las dudas de procedimiento (decretos-ley, grupos, datos de votaciones). El visto bueno de la persona pasa del 21 al 28 dic, porque antes hay que corregir el borrador. Ese mismo día, las 10 cifras de la matriz y la del PSOE.
+  - Lun 28 dic: sin cambios (probar las fuentes, las cuatro cifras que vencen el 31 y el criterio de las 100 visitas por semana), más el visto bueno de los criterios.
 
 ## Revisión del 12 de diciembre (quinta semanal)
 
@@ -14,7 +24,7 @@
   - *Lo que vale tu voto* con 2026 se hace cuando la Junta Electoral Central publique el resumen de resultados en el BOE, que es el dato con valor legal y el contraste que usa el método. En 2023 tardó 40 días: se espera para la primera quincena de enero. Cada revisión semanal lo mira. Hasta entonces la página sigue con 2023 y lo dice.
   - **Vía única elegida (la persona, 12 dic): auditar al Gobierno que salga del 29N**, con la forma descrita en la Fase D. Absorbe el Promesómetro reducido y el Decretómetro. No se preparan piezas diarias para redes.
   - Todavía no hay Gobierno que medir: las Cortes se constituyen el 23 de diciembre (Real Decreto 806/2026) y no hay fecha de investidura. Hasta entonces se prepara lo que no depende de quién gobierne:
-    - Criterios del marcador (qué es «cumplida», «parcial», «incumplida»…): borrador hecho el 12 dic en `internal/marcador/CRITERIOS.md`. Falta el visto bueno de la persona y una segunda lectura; se publican antes que cualquier ficha. Fecha: lun 21 dic.
+    - Criterios del marcador (qué es «cumplida», «parcial», «incumplida»…): borrador hecho el 12 dic en `internal/marcador/CRITERIOS.md`. Segunda lectura hecha el 14 dic (15 hallazgos). Falta incorporarla (lun 21 dic) y el visto bueno de la persona (lun 28 dic); se publican antes que cualquier ficha.
     - Probar las fuentes (BOE y datos abiertos de votaciones del Congreso): lun 28 dic.
     - Descargar, con su huella, los programas del 29N de los partidos que entren en el Gobierno y de los grupos del Congreso: cuando se constituyan los grupos, en enero.
     - Primeras fichas: tras la toma de posesión del Gobierno.

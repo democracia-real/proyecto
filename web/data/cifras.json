@@ -94,12 +94,12 @@
       "url": "https://datoelectoral.es/participacion",
       "fragmento": "23 de julio de 2023 | 37.469.458 | 24.952.447 | 66,6 % | 33,4 %",
       "calculo": "Media simple de la abstención de las 16 convocatorias: 28,1%",
-      "consultado": "2026-10-11",
+      "consultado": "2026-12-14",
       "estado": "verificado",
       "verificado_por": ["ia:claude (Cursor), con fuente descargada"],
       "revision_humana": "fjlogrono (2026-10-18)",
-      "revisar_en": "2026-12-15",
-      "nota": "Revisar tras las elecciones del 29 de noviembre de 2026.",
+      "revisar_en": "2027-01-15",
+      "nota": "Media de 1977 a 2023. Revisado el 14 dic 2026: la serie de Dato Electoral aún no incluye el 29N. Se rehace con 2026 cuando la Junta Electoral Central publique el resumen de resultados en el BOE.",
       "texto_en": {
         "web/index.html": "data-count=\"28\" data-suffix=\"%\"",
         "web/docs/radiografia.html": "28%",
@@ -211,22 +211,22 @@
     },
     {
       "id": "paro-juvenil",
-      "afirmacion": "El paro de los menores de 25 años era del 22,8% en España en septiembre de 2026, frente al 15,5% de la UE (unas 1,5 veces)",
-      "valor": "22,8%",
-      "periodo": "Septiembre de 2026, desestacionalizado",
-      "fuente": "Eurostat, euroindicador de desempleo (30 oct 2026)",
-      "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/3-30102026-bp",
-      "fragmento": "In September 2026, the youth unemployment rate was 15.5% in the EU, up from 15.4% in the previous month",
-      "calculo": "22,8 / 15,5 = 1,47",
-      "consultado": "2026-11-01",
+      "afirmacion": "El paro de los menores de 25 años era del 23,3% en España en octubre de 2026, frente al 15,9% de la UE (unas 1,5 veces)",
+      "valor": "23,3%",
+      "periodo": "Octubre de 2026, desestacionalizado",
+      "fuente": "Eurostat, euroindicador de desempleo (2 dic 2026)",
+      "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/3-02122026-ap",
+      "fragmento": "In October 2026, the youth unemployment rate was 15.9% in the EU, up from 15.8% in the previous month [...] Seasonally adjusted youth (under 25s) unemployment. Rates (%) Oct-25 Jul-26 Aug-26 Sep-26 Oct-26 [...] Spain 24.1 23.0 22.8 22.9 23.3",
+      "calculo": "23,3 / 15,9 = 1,47",
+      "consultado": "2026-12-14",
       "estado": "verificado",
-      "nota": "La EPA del tercer trimestre de 2026 da 23,3% (INE, tabla 65334). Se comparan datos de una sola fuente. Sustituye a «26,6%, el doble que en Europa».",
-      "verificado_por": ["ia:claude (Claude Code), con fuente descargada", "ia:claude-sonnet (Claude Code), segunda comprobación independiente sin ver la primera"],
+      "nota": "Sustituye al 22,8% de septiembre (euroindicador del 30 oct), que Eurostat revisó al 22,9%. La EPA del tercer trimestre de 2026 da 23,3% (INE, tabla 65334). Se comparan datos de una sola fuente. Sustituye a «26,6%, el doble que en Europa».",
+      "verificado_por": ["ia:claude-opus-5-5 (Claude Code), con fuente descargada (2026-12-14)", "ia:claude-sonnet (Claude Code), segunda comprobación independiente sin ver la primera (2026-12-14): coincide en 23,3%, 15,9% y 1,47"],
       "revision_humana": null,
-      "revisar_en": "2026-12-15",
+      "revisar_en": "2027-01-08",
       "texto_en": {
-        "web/index.html": "data-count=\"22.8\"",
-        "web/docs/radiografia.html": "22,8%"
+        "web/index.html": "data-count=\"23.3\"",
+        "web/docs/radiografia.html": "23,3%"
       }
     },
     {
@@ -573,11 +573,11 @@
       "url": "https://www.boe.es/boe/dias/2023/09/01/pdfs/BOE-A-2023-18907.pdf",
       "fragmento": "Cuadro I, Total estatal: Electores 37.469.458 · Votantes 24.952.447 · Votos Válidos 24.688.087 · Votos a Candidaturas 24.487.414 · Votos en Blanco 200.673 · Votos Nulos 264.360",
       "calculo": "24.688.087 / 350 = 70.537,4",
-      "consultado": "2026-11-01",
+      "consultado": "2026-12-14",
       "estado": "verificado",
       "verificado_por": ["ia:claude-opus-5-5 (Claude Code), con fuente descargada y script reproducible (data/voto-2023/calcular.py)", "ia:claude-sonnet-5-5, verificación independiente contra el PDF del BOE sin ver el cálculo (2026-11-01): coincide (Total estatal y 24.688.087 / 350). Detalle en data/voto-2023/VERIFICACION.md"],
       "revision_humana": null,
-      "revisar_en": "2026-12-15",
+      "revisar_en": "2027-01-15",
       "texto_en": {
         "web/voto.html": "<div class=\"rx-card-value\">70.537</div>",
         "web/data/voto-2023.json": "\"votos_por_escano\": 70537.4"
@@ -592,11 +592,11 @@
       "url": "https://www.boe.es/boe/dias/2023/09/01/pdfs/BOE-A-2023-18907.pdf",
       "fragmento": "Cuadro I (votos válidos, tercera columna): Teruel 106.352 76.561 75.913 75.503 410 648; Madrid 5.224.561 3.639.500 3.608.673 3.579.713 28.960 30.827. Cuadro II: Teruel 3 escaños, Madrid 37",
       "calculo": "Teruel 75.913 / 3 = 25.304,3; Madrid 3.608.673 / 37 = 97.531,7; Madrid / Teruel = 3,85. Las 52 ordenadas en web/data/voto-2023.csv",
-      "consultado": "2026-11-01",
+      "consultado": "2026-12-14",
       "estado": "verificado",
       "verificado_por": ["ia:claude-opus-5-5 (Claude Code), con fuente descargada y script reproducible (data/voto-2023/calcular.py)", "ia:claude-sonnet-5-5, verificación independiente contra el PDF del BOE sin ver el cálculo (2026-11-01): coinciden los votos válidos y escaños de Teruel y Madrid. Detalle en data/voto-2023/VERIFICACION.md"],
       "revision_humana": null,
-      "revisar_en": "2026-12-15",
+      "revisar_en": "2027-01-15",
       "texto_en": {
         "web/voto.html": "25.304 &rarr; 97.532",
         "web/data/voto-2023.json": "\"mas_votos_por_escano\": \"Madrid\""
@@ -611,12 +611,12 @@
       "url": "https://www.boe.es/boe/dias/2023/09/01/pdfs/BOE-A-2023-18907.pdf",
       "fragmento": "Cuadro III. Relación de votos correspondientes a cada uno de los partidos, federaciones, coaliciones o agrupaciones de electores que no han obtenido escaño",
       "calculo": "En cada una de las 52 circunscripciones, suma de los votos de las candidaturas con 0 escaños allí (las del cuadro II con 0 escaños en esa provincia y todas las del cuadro III) = 1.930.424 en total; / 24.688.087 votos válidos = 7,82%",
-      "consultado": "2026-11-01",
+      "consultado": "2026-12-14",
       "estado": "verificado",
       "nota": "No son «votos perdidos» en sentido estricto: cuentan para la barrera del 3%, la financiación y como expresión política. Lo que no hicieron es elegir a nadie en su provincia.",
       "verificado_por": ["ia:claude-opus-5-5 (Claude Code), con fuente descargada y script reproducible (data/voto-2023/calcular.py)", "ia:claude-sonnet-5-5, verificación independiente contra el PDF del BOE sin ver el cálculo (2026-11-01): coincide; suma propia de las 52 provincias desde el PDF = 1.930.424. Detalle en data/voto-2023/VERIFICACION.md"],
       "revision_humana": null,
-      "revisar_en": "2026-12-15",
+      "revisar_en": "2027-01-15",
       "texto_en": {
         "web/voto.html": "1.930.424",
         "web/data/voto-2023.json": "\"votos_sin_escano\": 1930424"
@@ -631,12 +631,12 @@
       "url": "https://www.boe.es/boe/dias/2023/09/01/pdfs/BOE-A-2023-18907.pdf",
       "fragmento": "Cuadro I: Soria 75.768 51.157 50.769 50.484 285 388; Madrid 5.224.561 3.639.500 3.608.673 3.579.713 28.960 30.827. Cuadro II: Soria 2 escaños, Madrid 37. RD 1037/2022, anexo I: Soria. 88.377; Madrid. 6.750.336",
       "calculo": "Votos válidos por escaño: Soria 50.769 / 2 = 25.384,5; Madrid 3.608.673 / 37 = 97.531,7; cociente 3,84. Electores: 75.768 / 2 = 37.884; 5.224.561 / 37 = 141.204,4; 3,73. Habitantes: 88.377 / 2 = 44.188,5; 6.750.336 / 37 = 182.441,5; 4,13",
-      "consultado": "2026-11-01",
+      "consultado": "2026-12-14",
       "estado": "verificado",
       "nota": "Sustituye a «Soria vale casi 6 veces Madrid» de sistema_electoral.md, que comparaba los votos de las dos candidaturas elegidas en Soria (14.966 y 18.895) con los votos por escaño de todo Madrid. El cociente D'Hondt del último escaño da 6,11 (91.448,9 / 14.966), pero depende de cómo se repartan los votos entre candidaturas y no mide el peso del voto.",
       "verificado_por": ["ia:claude-opus-5-5 (Claude Code), con fuente descargada y script reproducible (data/voto-2023/calcular.py)", "ia:claude-sonnet-5-5, verificación independiente contra el PDF del BOE sin ver el cálculo (2026-11-01): coinciden Soria y Madrid y el cociente 3,84. Detalle en data/voto-2023/VERIFICACION.md"],
       "revision_humana": null,
-      "revisar_en": "2026-12-15",
+      "revisar_en": "2027-01-15",
       "texto_en": {
         "web/voto.html": "un voto en Soria pes&oacute; 3,8 veces uno de Madrid",
         "01_diagnostico_del_sistema/sistema_electoral.md": "| **Madrid / Soria** | | **3,84** | **3,73** | **4,13** |",
@@ -652,12 +652,12 @@
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672",
       "fragmento": "No se tienen en cuenta aquellas candidaturas que no hubieran obtenido, al menos, el 3 por 100 de los votos válidos emitidos en la circunscripción.",
       "calculo": "python -I data/voto-2023/calcular.py → «Reparto reproducido en 52 de 52 circunscripciones (350 escaños)». El script se para si una sola candidatura no coincide, y antes contrasta votos y escaños de las 550 candidaturas-provincia con el BOE",
-      "consultado": "2026-11-01",
+      "consultado": "2026-12-14",
       "estado": "verificado",
       "nota": "En 2023 la barrera del 3% no cambió ningún escaño: sin ella el reparto habría sido el mismo.",
       "verificado_por": ["ia:claude-opus-5-5 (Claude Code), con fuente descargada y script reproducible (data/voto-2023/calcular.py)", "ia:claude-sonnet-5-5, verificación independiente contra el PDF del BOE sin ver el cálculo (2026-11-01): reparto recalculado a mano en 5 de 52 circunscripciones (Soria, Teruel, Madrid, Barcelona, Ceuta): coincide. Detalle en data/voto-2023/VERIFICACION.md"],
       "revision_humana": null,
-      "revisar_en": "2026-12-15",
+      "revisar_en": "2027-01-15",
       "texto_en": {
         "web/voto.html": "350 de 350",
         "web/data/voto-2023.json": "\"circunscripciones_reproducidas\": 52"
@@ -672,11 +672,11 @@
       "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20742",
       "fragmento": "Cádiz. Ocho. [...] Madrid. Treinta y ocho.",
       "calculo": "Anexo del RD 806/2026 frente al del RD 400/2023 (Cádiz 9, Madrid 37), circunscripción a circunscripción en data/voto-2023/calcular.py: solo cambian esas dos",
-      "consultado": "2026-11-01",
+      "consultado": "2026-12-14",
       "estado": "verificado",
       "verificado_por": ["ia:claude-opus-5-5 (Claude Code), con fuente descargada y script reproducible (data/voto-2023/calcular.py)", "ia:claude-sonnet-5-5, verificación independiente sin ver el cálculo (2026-11-01): los anexos de los RD 400/2023 y 806/2026 suman 350 y solo difieren en Madrid (37 a 38) y Cádiz (9 a 8); las copias guardadas son idénticas a las páginas del BOE. Detalle en data/voto-2023/VERIFICACION.md"],
       "revision_humana": null,
-      "revisar_en": "2026-12-15",
+      "revisar_en": "2027-01-15",
       "texto_en": {
         "web/voto.html": "Madrid 38 &middot; C&aacute;diz 8",
         "web/data/voto-2023.json": "\"escanos_2026\": 38"
@@ -691,14 +691,14 @@
       "url": "https://www.boe.es/boe/dias/2023/09/01/pdfs/BOE-A-2023-18907.pdf",
       "fragmento": "Cuadro I: 1.999.340 1.451.187 1.437.161 1.426.351 10.810 14.026 Valencia/València. Cuadro II: Valencia/València. 16",
       "calculo": "1.437.161 / 16; cociente sobre 24.688.087 / 350 = 70.537,4",
-      "consultado": "2026-11-10",
+      "consultado": "2026-12-14",
       "estado": "verificado",
       "verificado_por": [
         "ia:claude-opus-5-5 (Claude Code), calculado de web/data/voto-2023.json, que reproduce el Excel provincial del Ministerio del Interior (data/voto-2023/calcular.py)",
         "ia:claude-sonnet-5-5, segunda comprobación independiente sin ver la primera (2026-11-10), con el PDF del BOE descargado: mismos votos válidos, escaños y cociente"
       ],
       "revision_humana": null,
-      "revisar_en": "2026-12-15",
+      "revisar_en": "2027-01-15",
       "texto_en": {
         "web/data/voto-2023.json": "\"votos_por_escano\": 89822.6"
       }
@@ -712,14 +712,14 @@
       "url": "https://www.boe.es/boe/dias/2023/09/01/pdfs/BOE-A-2023-18907.pdf",
       "fragmento": "Cuadro I: 162.998 104.671 103.410 102.488 922 1.261 Zamora. Cuadro II: Zamora. 3",
       "calculo": "103.410 / 3; cociente sobre 24.688.087 / 350 = 70.537,4",
-      "consultado": "2026-11-10",
+      "consultado": "2026-12-14",
       "estado": "verificado",
       "verificado_por": [
         "ia:claude-opus-5-5 (Claude Code), calculado de web/data/voto-2023.json, que reproduce el Excel provincial del Ministerio del Interior (data/voto-2023/calcular.py)",
         "ia:claude-sonnet-5-5, segunda comprobación independiente sin ver la primera (2026-11-10), con el PDF del BOE descargado: mismos votos válidos, escaños y cociente"
       ],
       "revision_humana": null,
-      "revisar_en": "2026-12-15",
+      "revisar_en": "2027-01-15",
       "texto_en": {
         "web/data/voto-2023.json": "\"votos_por_escano\": 34470.0"
       }
@@ -733,14 +733,14 @@
       "url": "https://www.boe.es/boe/dias/2023/09/01/pdfs/BOE-A-2023-18907.pdf",
       "fragmento": "Cuadro I: 1.017.958 644.801 637.098 629.995 7.103 7.703 Cádiz. Cuadro II: Cádiz. 9",
       "calculo": "637.098 / 9 = 70.788,7; cociente sobre 24.688.087 / 350 = 70.537,4",
-      "consultado": "2026-11-16",
+      "consultado": "2026-12-14",
       "estado": "verificado",
       "verificado_por": [
         "ia:claude-opus-5-5 (Claude Code), calculado de web/data/voto-2023.json, que reproduce el Excel provincial del Ministerio del Interior (data/voto-2023/calcular.py)",
         "ia:claude-sonnet-5-5, segunda comprobación independiente sin ver la primera (2026-11-16), con el PDF del BOE descargado: mismos votos válidos, escaños y cociente; las 52 filas del cuadro I suman el total estatal"
       ],
       "revision_humana": null,
-      "revisar_en": "2026-12-15",
+      "revisar_en": "2027-01-15",
       "texto_en": {
         "web/data/voto-2023.json": "\"votos_por_escano\": 70788.7"
       }
