@@ -1,8 +1,17 @@
 # Ruta
 
-*Actualizada: 14 diciembre 2026 · Es el único documento que dice **qué hacer y en qué orden**. Los demás son detalle.*
+*Actualizada: 21 diciembre 2026 · Es el único documento que dice **qué hacer y en qué orden**. Los demás son detalle.*
 
 ---
+
+## Revisión del 21 de diciembre (séptima semanal)
+
+- Hecho, en su fecha: las 10 cifras de la matriz y la del PSOE, revisadas hoy. Ningún valor cambia (mismas huellas, citas literales; el PSOE sigue con la copia de la Wayback Machine del 3 dic). Y los criterios del marcador, corregidos con los 15 hallazgos de la segunda lectura, con las dudas de procedimiento comprobadas en el BOE (Constitución art. 86; Reglamento del Congreso arts. 23 y 24).
+- No va nada tarde. No hay piezas para redes.
+- Cambios del plan (dos próximas semanas):
+  - Lun 28 dic: sin cambios. Probar las fuentes (BOE y datos abiertos de votaciones del Congreso, que hoy dieron 403), las cuatro cifras que vencen el 31, el criterio de las 100 visitas por semana y el visto bueno de la persona a los criterios. También mirar qué grupos se constituyen (plazo de cinco días desde el 23 dic).
+  - Lun 4 ene: calculadoras con los parámetros de 2027, si están en el BOE (SMI de 18.004 €, cotizaciones, cuota de autónomos).
+- Los resultados del 29N siguen sin estar en el BOE.
 
 ## Revisión del 14 de diciembre (sexta semanal)
 

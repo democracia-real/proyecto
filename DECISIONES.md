@@ -6,6 +6,21 @@
 
 ---
 
+## 21 diciembre 2026 (revisión semanal)
+
+| Decisión | Motivo | Quién |
+|----------|--------|-------|
+| Las 11 cifras de la matriz (`reglas-*`) se renuevan sin cambios de valor. Próxima revisión, el 18 ene 2027 | Se descargaron otra vez los documentos oficiales de los siete partidos con la matriz: misma huella SHA-256 que las copias del 1 nov, y `construir.py` confirma que las citas siguen literales y que el recuento da lo mismo (54 celdas; sí 16, parcial 23, no 3, no consta 12). Como no cambia ningún valor, no hace falta una segunda IA; el registro anota la comprobación | IA |
+| La cifra del PSOE (`reglas-psoe-mandatos`) sigue verificada con la copia de la Wayback Machine del 3 dic | psoe.es sigue devolviendo una página de bloqueo de 944 bytes en vez del PDF. Es el mismo documento que el del 1 nov. Si el bloqueo sigue, se mantiene así | IA |
+| El código ético de EH Bildu (`ES_1718867941.pdf`) ya no está en la web en vivo (error 404). Se conserva la copia de la Wayback Machine, que es la que usa la matriz | Ninguna cifra del registro depende de ese documento; la matriz ya decía que estaba retirado de la web | IA |
+| Los criterios del marcador incorporan los 15 hallazgos de la segunda lectura (`internal/marcador/CRITERIOS.md`). Cambios principales: estado nuevo «cumplida tarde»; «incumplida» cuando vence el plazo sin norma en vigor; «no comprobable» deja de ser un estado; «sin clasificar» se resuelve en 30 días; entran los reales decretos ordinarios y las tomas en consideración; el voto del grupo es el de la mayoría de quienes votan; «no comparable» para textos que van menos lejos que el programa | Lo decidido el 14 dic: incorporar la segunda lectura antes de pedir el visto bueno | IA |
+| Comprobado contra el BOE: la Constitución (art. 86.2: el Congreso se pronuncia en 30 días sobre la convalidación o la derogación, sin decir desde cuándo vale la derogación) y el Reglamento del Congreso (art. 23: 15 diputados, o 5 con el 15% de los votos de las circunscripciones donde se presentan o el 5% del total; art. 24: cinco días para constituir los grupos). Los criterios no afirman más que eso | Eran las dudas del punto 10 de la segunda lectura | IA |
+| Los datos abiertos de votaciones del Congreso no se han podido comprobar: congreso.es rechaza la descarga automática (error 403). Se prueba el 28 dic, y el punto sigue marcado como pendiente en los criterios | Que no se afirme lo que no se ha visto | IA |
+| El visto bueno de la persona a los criterios es el 28 dic, como se fijó el 14 dic | Los criterios ya están corregidos; falta que los lea | Persona |
+| Sin piezas para redes esta semana | Lo decidido el 12 dic: la vía única es el marcador y no hay piezas diarias | IA |
+
+---
+
 ## 14 diciembre 2026 (revisión semanal)
 
 | Decisión | Motivo | Quién |
@@ -362,3 +377,4 @@
 | 17-23 nov (cuarta revisión y medido por la IA el 23 nov) | 0 (nadie ha señalado un error) | Calendario: Valencia, Zamora y Cádiz (17-19), el autónomo (20) y las listas (21) en su día; el presupuesto (22), un día tarde, el 23. RUTA: la revisión de las 11 cifras de la matriz, tres días tarde (23) | Web: 80 visitas y 90 páginas vistas en los últimos 30 días (Cloudflare Web Analytics, sin bots; cuenta por muestreo, de 10 en 10), la mitad directas, que incluyen las comprobaciones de la IA y la persona. Google: 9 clics y 2.310 impresiones del 7 al 21 nov, casi todas por «partitocracia». Chat: 0 usos desde el 13 nov. TikTok: unas 250 visualizaciones por vídeo (8 vídeos). YouTube: 1.600 visualizaciones en 28 días. X: de 1 a 9 visualizaciones por mensaje | X 2, Instagram 0, TikTok 0, YouTube 7 | 0 (6 correos a verificadores el 12 nov; un acuse, ninguna publicación) | — | 0 € |
 | 24 nov-12 dic (quinta revisión, 12 dic; las del 30 nov y el 7 dic no se ejecutaron) | 0 señalados (ningún aviso abierto en GitHub). Una cifra desfasada 12 días: el I+D seguía con 2024 cuando el INE ya había publicado 2025; corregida el 12 dic | Calendario: 3 de 4 piezas (24, 25 y 26 nov en su día; la del 27 no salió). RUTA: 0 de 3 (*Lo que vale tu voto* con 2026, Promesómetro reducido y elección de la vía única, todas del 29-30 nov). Revisión de cifras vencidas el 30 nov: 12 días tarde | La persona | La persona | 0 conocidas | — | 0 € |
 | 13-14 dic (sexta revisión, 14 dic) | 0 (ningún aviso abierto en GitHub; nadie ha señalado un error) | RUTA: 1 de 1 (las 11 cifras que vencían el 15, revisadas el 14). Adelantada: la segunda lectura de los criterios del marcador, prevista para el 21. Calendario: sin piezas, como se decidió | Medido por la IA el 14 dic en Cloudflare Web Analytics (sin bots; cuenta por muestreo): 30 visitas y 30 páginas vistas del 8 al 14 dic; 180 visitas y 220 páginas vistas en 30 días, con el máximo el 30 nov (unas 30 visitas) | X 2, Instagram 0, TikTok 0, YouTube 7 (sin cambios desde el 23 nov) | 0 conocidas | — | 0 € |
+| 15-21 dic (séptima revisión, 21 dic) | 0 (nadie ha señalado un error) | RUTA: 2 de 2 (criterios del marcador corregidos con la segunda lectura, y las 11 cifras de la matriz y la del PSOE revisadas, ambas el día previsto). Calendario: sin piezas, como se decidió | La persona | La persona | 0 conocidas | — | 0 € |
